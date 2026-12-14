@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://bp8eeyqg3yn53"]
+
+[ext_resource type="Script" uid="uid://buhrl7e7bvlif" path="res://Scripts/personalizar.gd" id="1_fghnk"]
+[ext_resource type="Texture2D" uid="uid://b13mt7l1mifkp" path="res://Assets/Tamagotchi/Home.png" id="1_ypb2y"]
+[ext_resource type="PackedScene" uid="uid://ch0q75ryr8fu0" path="res://Scenes/Huevo.tscn" id="2_hqvqg"]
+
+[node name="Node2D" type="Node2D" unique_id=1075609898]
+script = ExtResource("1_fghnk")
+
+[node name="Home" type="Sprite2D" parent="." unique_id=1175618854]
+position = Vector2(674.9999, 540)
+scale = Vector2(0.5999999, 0.6398104)
+texture = ExtResource("1_ypb2y")
+
+[node name="Cara1" type="Button" parent="." unique_id=2018938357]
+offset_left = 128.0
+offset_top = 126.0
+offset_right = 462.0
+offset_bottom = 243.0
+text = "Cara 1"
+
+[node name="Cara2" type="Button" parent="." unique_id=83229073]
+offset_left = 519.0
+offset_top = 126.0
+offset_right = 853.0
+offset_bottom = 243.0
+text = "Cara 2"
+
+[node name="Cara3" type="Button" parent="." unique_id=1514187474]
+offset_left = 912.0
+offset_top = 126.0
+offset_right = 1246.0
+offset_bottom = 243.0
+text = "Cara 3"
+
+[node name="Enviar" type="Button" parent="." unique_id=1584765899]
+offset_left = 890.0
+offset_top = 929.0
+offset_right = 1025.0
+offset_bottom = 998.0
+text = "Enviar"
+
+[node name="LineEdit" type="LineEdit" parent="." unique_id=1471863379]
+offset_left = 466.0
+offset_top = 928.0
+offset_right = 871.0
+offset_bottom = 998.0
+placeholder_text = "Nombre"
+
+[node name="Node2D" parent="." unique_id=2072471705 instance=ExtResource("2_hqvqg")]
+position = Vector2(689, 578)
+scale = Vector2(0.7175263, 0.7175263)
+
+[connection signal="pressed" from="Cara1" to="." method="_on_cara_1_pressed"]
+[connection signal="pressed" from="Cara2" to="." method="_on_cara_2_pressed"]
+[connection signal="pressed" from="Cara3" to="." method="_on_cara_3_pressed"]
+[connection signal="pressed" from="Enviar" to="." method="_on_enviar_pressed"]

@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://ch0q75ryr8fu0"]
+
+[ext_resource type="Texture2D" uid="uid://cs3id1hh7lne0" path="res://Assets/Tamagotchi/Egg.png" id="1_at8bb"]
+[ext_resource type="Script" uid="uid://bpdrviryjys0w" path="res://Scripts/huevo.gd" id="1_e35g4"]
+
+[sub_resource type="Animation" id="Animation_e35g4"]
+resource_name = "IDLE"
+length = 2.0
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Egg:scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 0.9141519)]
+}
+
+[sub_resource type="Animation" id="Animation_gfb26"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Egg:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_gfb26"]
+_data = {
+&"IDLE": SubResource("Animation_e35g4"),
+&"RESET": SubResource("Animation_gfb26")
+}
+
+[node name="Node2D" type="Node2D" unique_id=2072471705]
+script = ExtResource("1_e35g4")
+
+[node name="Egg" type="Sprite2D" parent="." unique_id=1331077705]
+position = Vector2(-1, 456)
+texture = ExtResource("1_at8bb")
+offset = Vector2(1, -414.75)
+
+[node name="Face1" type="Sprite2D" parent="Egg" unique_id=1741866430]
+position = Vector2(4, -464.83206)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=679837287]
+libraries/ = SubResource("AnimationLibrary_gfb26")

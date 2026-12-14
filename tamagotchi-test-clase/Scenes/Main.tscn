@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://dklvqxdhbg0ol"]
+
+[ext_resource type="Script" uid="uid://dcacq06k4w2l2" path="res://Scenes/main.gd" id="1_jw32o"]
+[ext_resource type="Texture2D" uid="uid://b13mt7l1mifkp" path="res://Assets/Tamagotchi/Home.png" id="2_rgh2o"]
+[ext_resource type="PackedScene" uid="uid://ch0q75ryr8fu0" path="res://Scenes/Huevo.tscn" id="3_pbw6q"]
+[ext_resource type="Texture2D" uid="uid://biq06iew0ggtu" path="res://Assets/Tamagotchi/Energy.png" id="3_v1gob"]
+[ext_resource type="Texture2D" uid="uid://blp6ey2i3nesj" path="res://Assets/Tamagotchi/Food.png" id="4_jw32o"]
+[ext_resource type="Texture2D" uid="uid://ct7bs6cvv5k3l" path="res://Assets/Tamagotchi/Happyness.png" id="5_50glp"]
+[ext_resource type="Texture2D" uid="uid://bisva55tlkkc5" path="res://Assets/Tamagotchi/Money.png" id="6_vy5pj"]
+
+[node name="Node2D" type="Node2D" unique_id=1075609898]
+script = ExtResource("1_jw32o")
+
+[node name="Home" type="Sprite2D" parent="." unique_id=1175618854]
+position = Vector2(674.9999, 540)
+scale = Vector2(0.5999999, 0.6398104)
+texture = ExtResource("2_rgh2o")
+
+[node name="Huevo" parent="." unique_id=2072471705 instance=ExtResource("3_pbw6q")]
+position = Vector2(689, 578)
+scale = Vector2(0.7175263, 0.7175263)
+
+[node name="Energy" type="Sprite2D" parent="." unique_id=145103613]
+position = Vector2(125.000015, 106)
+scale = Vector2(0.19902708, 0.19902708)
+texture = ExtResource("3_v1gob")
+
+[node name="Food" type="Sprite2D" parent="." unique_id=578769160]
+position = Vector2(442.00003, 102)
+scale = Vector2(0.20224872, 0.20224872)
+texture = ExtResource("4_jw32o")
+
+[node name="Happyness" type="Sprite2D" parent="." unique_id=437017744]
+position = Vector2(777.00006, 104.00001)
+scale = Vector2(0.17862321, 0.17862321)
+texture = ExtResource("5_50glp")
+
+[node name="Money" type="Sprite2D" parent="." unique_id=1650616190]
+position = Vector2(114.75004, 280.25)
+scale = Vector2(0.19249994, 0.18950003)
+texture = ExtResource("6_vy5pj")
+
+[node name="Energy_Label" type="Label" parent="." unique_id=67022698]
+offset_left = 163.0
+offset_top = 49.0
+offset_right = 265.0
+offset_bottom = 141.0
+theme_override_constants/outline_size = 28
+theme_override_font_sizes/font_size = 67
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Money_Label" type="Label" parent="." unique_id=1369247768]
+offset_left = 171.0
+offset_top = 232.0
+offset_right = 273.0
+offset_bottom = 324.0
+theme_override_constants/outline_size = 28
+theme_override_font_sizes/font_size = 67
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Food_Label" type="Label" parent="." unique_id=133511082]
+offset_left = 514.0
+offset_top = 60.0
+offset_right = 616.0
+offset_bottom = 152.0
+theme_override_constants/outline_size = 28
+theme_override_font_sizes/font_size = 67
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Happyness_label" type="Label" parent="." unique_id=424364722]
+offset_left = 836.0
+offset_top = 49.0
+offset_right = 938.0
+offset_bottom = 141.0
+theme_override_constants/outline_size = 28
+theme_override_font_sizes/font_size = 67
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Nombre" type="Label" parent="." unique_id=1624253033]
+offset_left = 949.0
+offset_top = 46.0
+offset_right = 1331.0
+offset_bottom = 138.0
+theme_override_constants/outline_size = 28
+theme_override_font_sizes/font_size = 67
+text = "sdfsdfsdfsf"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Dormir" type="Button" parent="." unique_id=2047121470]
+offset_left = 1069.0
+offset_top = 919.0
+offset_right = 1288.0
+offset_bottom = 1006.0
+text = "Dormir"
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1428422771]
+visible = false
+offset_right = 1351.0
+offset_bottom = 1082.0
+color = Color(0, 0, 0, 0.8509804)
+
+[connection signal="pressed" from="Dormir" to="." method="_on_dormir_pressed"]
