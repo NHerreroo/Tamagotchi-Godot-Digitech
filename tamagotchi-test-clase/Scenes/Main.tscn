@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://ch0q75ryr8fu0" path="res://Scenes/Huevo.tscn" id="3_pbw6q"]
 [ext_resource type="Texture2D" uid="uid://biq06iew0ggtu" path="res://Assets/Tamagotchi/Energy.png" id="3_v1gob"]
 [ext_resource type="Texture2D" uid="uid://blp6ey2i3nesj" path="res://Assets/Tamagotchi/Food.png" id="4_jw32o"]
-[ext_resource type="Texture2D" uid="uid://ct7bs6cvv5k3l" path="res://Assets/Tamagotchi/Happyness.png" id="5_50glp"]
+[ext_resource type="Texture2D" uid="uid://c48lwo3gw038c" path="res://Assets/Tamagotchi/Happyness.png" id="5_50glp"]
 [ext_resource type="Texture2D" uid="uid://bisva55tlkkc5" path="res://Assets/Tamagotchi/Money.png" id="6_vy5pj"]
 
 [node name="Node2D" type="Node2D" unique_id=1075609898]

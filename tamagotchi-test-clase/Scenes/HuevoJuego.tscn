@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://brff6xdijc5x"]
+
+[ext_resource type="Script" uid="uid://bgwus823xd5gm" path="res://Scenes/huevo_juego.gd" id="1_q053e"]
+[ext_resource type="Texture2D" uid="uid://cs3id1hh7lne0" path="res://Assets/Tamagotchi/Egg.png" id="2_xotnb"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g4v7s"]
+radius = 330.0
+height = 816.0
+
+[node name="Node2D" type="Node2D" unique_id=2072471705]
+script = ExtResource("1_q053e")
+
+[node name="Egg" type="Sprite2D" parent="." unique_id=1331077705]
+position = Vector2(-1, 456)
+texture = ExtResource("2_xotnb")
+offset = Vector2(1, -414.75)
+
+[node name="Face1" type="Sprite2D" parent="Egg" unique_id=1741866430]
+position = Vector2(4, -464.83206)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1817965550 groups=["Huevo"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=645753224]
+position = Vector2(0, 63)
+shape = SubResource("CapsuleShape2D_g4v7s")

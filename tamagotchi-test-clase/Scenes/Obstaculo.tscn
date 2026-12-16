@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://cpaffu5eiiwnd"]
+
+[ext_resource type="Script" uid="uid://bdiwndqac4udy" path="res://Scenes/obstaculo.gd" id="1_14rvm"]
+[ext_resource type="Texture2D" uid="uid://dqkiwbrq3h4m5" path="res://Assets/Tamagotchi/Obstacle.png" id="1_762lx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(300, 994)
+
+[node name="Node2D" type="Node2D" unique_id=127382959]
+script = ExtResource("1_14rvm")
+
+[node name="Obstacle" type="Sprite2D" parent="." unique_id=1022688652]
+position = Vector2(3, 785.50006)
+scale = Vector2(0.852, 1.0109999)
+texture = ExtResource("1_762lx")
+
+[node name="Obstacle2" type="Sprite2D" parent="." unique_id=1583697873]
+position = Vector2(-3.9999979, -802.89264)
+rotation = -3.1415927
+scale = Vector2(0.852, 1.0082147)
+texture = ExtResource("1_762lx")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=896847082]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=178593649]
+position = Vector2(8, 793)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Area2D" unique_id=443985555]
+position = Vector2(1, -819)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
