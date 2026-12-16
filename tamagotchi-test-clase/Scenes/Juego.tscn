@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cy4umcpetbaun"]
+
+[ext_resource type="Script" uid="uid://cw4qtr7acswm7" path="res://Scenes/juego.gd" id="1_bdrfq"]
+[ext_resource type="PackedScene" uid="uid://brff6xdijc5x" path="res://Scenes/HuevoJuego.tscn" id="1_ceydv"]
+
+[node name="Node2D" type="Node2D" unique_id=1653925906]
+script = ExtResource("1_bdrfq")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=84860609]
+position = Vector2(675, 540)
+
+[node name="Node2D" parent="." unique_id=2072471705 instance=ExtResource("1_ceydv")]
+position = Vector2(226, 546)
+scale = Vector2(0.17313467, 0.17313467)
