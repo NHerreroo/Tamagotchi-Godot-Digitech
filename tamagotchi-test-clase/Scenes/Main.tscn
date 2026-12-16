@@ -133,10 +133,10 @@ offset_bottom = 1082.0
 color = Color(0, 0, 0, 0.8509804)
 
 [node name="Button" type="Button" parent="." unique_id=1899020217]
-offset_left = 591.0
-offset_top = 920.0
-offset_right = 920.0
-offset_bottom = 1025.0
+offset_left = 649.0
+offset_top = 911.0
+offset_right = 978.0
+offset_bottom = 1016.0
 text = "Jugar"
 
 [node name="Button2" type="Button" parent="." unique_id=37119584]
@@ -163,7 +163,15 @@ position = Vector2(109, 848.99994)
 scale = Vector2(0.20949998, 0.20949998)
 texture = ExtResource("9_bmxlf")
 
+[node name="Button4" type="Button" parent="." unique_id=1508963728]
+offset_left = 392.0
+offset_top = 942.0
+offset_right = 494.0
+offset_bottom = 1011.0
+text = "TIENDA"
+
 [connection signal="pressed" from="Dormir" to="." method="_on_dormir_pressed"]
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
 [connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]

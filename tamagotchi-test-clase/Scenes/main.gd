@@ -26,8 +26,15 @@ func _on_button_pressed() -> void:
 
 
 func _on_button_2_pressed() -> void:
-	pass # Replace with function body.
-
+	if Global.comida1 >= 1:
+		Global.comida1 -= 1
+		Global.hambre += 10
 
 func _on_button_3_pressed() -> void:
-	pass # Replace with function body.
+	if Global.comida2 >= 1:
+		Global.comida2 -= 1
+		Global.hambre += 10
+
+
+func _on_button_4_pressed() -> void:
+	get_tree().change_scene_to_file("res://Scenes/Tinda.tscn")
