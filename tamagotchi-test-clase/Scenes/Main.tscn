@@ -108,4 +108,12 @@ offset_right = 1351.0
 offset_bottom = 1082.0
 color = Color(0, 0, 0, 0.8509804)
 
+[node name="Button" type="Button" parent="." unique_id=1899020217]
+offset_left = 505.0
+offset_top = 908.0
+offset_right = 834.0
+offset_bottom = 1013.0
+text = "Jugar"
+
 [connection signal="pressed" from="Dormir" to="." method="_on_dormir_pressed"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

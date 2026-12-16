@@ -15,3 +15,7 @@ func _on_dormir_pressed() -> void:
 	await get_tree().create_timer(3).timeout
 	$ColorRect.visible = false
 	Global.energia += 3
+
+
+func _on_button_pressed() -> void:
+	get_tree().change_scene_to_file("res://Scenes/Juego.tscn")

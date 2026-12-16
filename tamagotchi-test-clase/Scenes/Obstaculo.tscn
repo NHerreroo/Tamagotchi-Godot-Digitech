@@ -10,7 +10,7 @@ size = Vector2(300, 994)
 script = ExtResource("1_14rvm")
 
 [node name="Obstacle" type="Sprite2D" parent="." unique_id=1022688652]
-position = Vector2(3, 785.50006)
+position = Vector2(3, 443.9999)
 scale = Vector2(0.852, 1.0109999)
 texture = ExtResource("1_762lx")
 
@@ -23,7 +23,7 @@ texture = ExtResource("1_762lx")
 [node name="Area2D" type="Area2D" parent="." unique_id=896847082]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=178593649]
-position = Vector2(8, 793)
+position = Vector2(8, 455)
 shape = SubResource("RectangleShape2D_g4v7s")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="Area2D" unique_id=443985555]

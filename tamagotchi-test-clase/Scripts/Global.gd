@@ -10,3 +10,7 @@ var hambre = 5
 var energia = 5
 
 var dinero = 10
+
+var dificultad_spawn = 3
+var dificultad_vel = 5
+var puntos = 0

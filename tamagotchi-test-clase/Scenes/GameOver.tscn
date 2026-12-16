@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://bjen2e0jmxs1y"]
+
+[ext_resource type="Texture2D" uid="uid://b13mt7l1mifkp" path="res://Assets/Tamagotchi/Home.png" id="1_m5628"]
+[ext_resource type="Script" uid="uid://ctew85eev3nvy" path="res://Scenes/game_over.gd" id="2_k52d1"]
+
+[node name="Home" type="Sprite2D" unique_id=408985099]
+position = Vector2(668, 544)
+scale = Vector2(0.6168889, 0.65758294)
+texture = ExtResource("1_m5628")
+script = ExtResource("2_k52d1")
+
+[node name="Dinero" type="Label" parent="." unique_id=1112818471]
+offset_left = -439.30118
+offset_top = -425.80185
+offset_right = 10.698822
+offset_bottom = -333.80185
+scale = Vector2(2.2354937, 2.2354937)
+theme_override_constants/outline_size = 28
+theme_override_font_sizes/font_size = 67
+text = "Has muerto :c"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1117517537]
+offset_left = -34.041786
+offset_top = -82.11891
+offset_right = 191.28244
+offset_bottom = 8.000046
+text = "Reintentar"
+
+[node name="Button2" type="Button" parent="." unique_id=80401212]
+offset_left = -34.041786
+offset_top = 69.95316
+offset_right = 191.28244
+offset_bottom = 160.07213
+text = "Salir"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

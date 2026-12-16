@@ -2,9 +2,32 @@
 
 [ext_resource type="Script" uid="uid://cw4qtr7acswm7" path="res://Scenes/juego.gd" id="1_bdrfq"]
 [ext_resource type="PackedScene" uid="uid://brff6xdijc5x" path="res://Scenes/HuevoJuego.tscn" id="1_ceydv"]
+[ext_resource type="Texture2D" uid="uid://b13mt7l1mifkp" path="res://Assets/Tamagotchi/Home.png" id="2_godn0"]
+[ext_resource type="Texture2D" uid="uid://bisva55tlkkc5" path="res://Assets/Tamagotchi/Money.png" id="4_y2452"]
 
 [node name="Node2D" type="Node2D" unique_id=1653925906]
 script = ExtResource("1_bdrfq")
+
+[node name="Home" type="Sprite2D" parent="." unique_id=1332926169]
+position = Vector2(681.5, 770.5)
+scale = Vector2(0.60844445, 0.9164692)
+texture = ExtResource("2_godn0")
+
+[node name="Money" type="Sprite2D" parent="." unique_id=881976423]
+position = Vector2(1221, 117)
+scale = Vector2(0.22599994, 0.22599994)
+texture = ExtResource("4_y2452")
+
+[node name="Dinero" type="Label" parent="." unique_id=965912634]
+offset_left = 739.0
+offset_top = 67.0
+offset_right = 1121.0
+offset_bottom = 159.0
+theme_override_constants/outline_size = 28
+theme_override_font_sizes/font_size = 67
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 1
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=84860609]
 position = Vector2(675, 540)
